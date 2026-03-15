@@ -42,7 +42,7 @@ a:active {
 }
 
 .header {
-  background-image: url("./images/pizza1.jpg");
+  background-image: url("../images/pizza1.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-attachment: fixed;
